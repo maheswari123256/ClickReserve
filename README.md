@@ -1,16 +1,83 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# BookingClone – House Booking Platform
 
-Currently, two official plugins are available:
+BookingClone is a responsive and modern hotel booking web application built using React and Vite. The platform allows users to search for hotels by city, filter results by price and rating, view detailed hotel information, and simulate booking a hotel. It is designed to provide a smooth user experience, making hotel discovery and booking intuitive and fast.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+-Search hotels by city
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+-Filter hotels by price and rating
 
-## Expanding the ESLint configuration
+-View hotel details with images and ratings
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+-Simulate hotel booking with “Book Now”
+
+-User login and registration (dummy)
+
+-Admin panel (dummy)
+
+-Responsive design for mobile, tablet, and desktop
+
+-Contact form to send messages
+
+-Booking confirmation page
+
+## Installation
+
+Follow these steps to set up BookingClone locally:
+
+1.Clone the repository
+
+git clone https://maheswari123256.github.io/ClickReserve/
+cd housebooking.com
+
+
+2.Install dependencies
+
+npm install
+
+
+3.Run the project locally
+
+npm run dev
+
+Open in browser
+Visit: http://localhost:5173/
+    
+## Screenshots
+
+![1]("https://github.com/user-attachments/assets/5513d462-3591-45ec-8dc6-80d55f3828c5")
+
+![2]("https://github.com/user-attachments/assets/86e8aa75-5b2f-4d49-b411-e29f422c24cc")
+
+![3]("https://github.com/user-attachments/assets/1a315ef1-1545-473c-9c74-506364919c87")
+
+![4]("https://github.com/user-attachments/assets/91b2dbe7-7a0c-4127-9248-bfcb13d70104")
+
+![5]("https://github.com/user-attachments/assets/f43ca535-5a20-4963-9b5b-54987127e83f")
+
+![6]("https://github.com/user-attachments/assets/3ff913c0-3b1d-4482-a0e2-4ba0f5fbdd51")
+
+
+
+
+
+## Demo
+
+
+
+
+https://github.com/user-attachments/assets/49c42fd4-9c96-44dc-a5a8-eeff1e34f362
+
+
+## Tech Stack
+
+Frontend: React, Vite, React Router, React Icons
+
+Styling: CSS Modules / custom CSS
+
+State Management: React Hooks
+
+Deployment: GitHub Pages
+
